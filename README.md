@@ -16,6 +16,7 @@
 - Python
 - HTML
 - CSS
+- JAVASCRIPT
 - Git & GitHub
 
 ## 🌱 Currently Learning
